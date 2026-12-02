@@ -1,0 +1,42 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.parallax {
+    height: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img1 {
+    background-image: url("วางลิงก์รูปที่_1_ตรงนี้");
+}
+
+.img2 {
+    background-image: url("วางลิงก์รูปที่_2_ตรงนี้");
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 15px 25px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.black-block {
+    background-color: black;
+    color: white;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
