@@ -16,11 +16,11 @@ body, html {
 }
 
 .img1 {
-    background-image: url("วางลิงก์รูปที่_1_ตรงนี้");
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/1/14/2010_Malaysian_GP_opening_lap.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original");
 }
 
 .img2 {
-    background-image: url("วางลิงก์รูปที่_2_ตรงนี้");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwHaK-b3Az7U_JYj9vMXqnpkAlTU_l6iauiBZ5IZijenqUTI54L0uk2jk&s=10");
 }
 
 .caption {
